@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ادارة المنتجات </title>
+</head>
+<body>
+    <div class="crud">
+        <div class="head">
+
+            <h2>crud</h2>
+            <p>ادارة المنتجات </p>
+        </div>
+        <div class="inuts">
+            <input type="text" id="title" placeholder="title">
+            <div class="price">
+                <input onkeyup="getTotal()" type="number"  placeholder="price" id="price">
+                <input onkeyup="getTotal()" type="number"  placeholder="taxes" id="taxes">
+                <input onkeyup="getTotal()" type="number"  placeholder="ads" id="ads">
+                <input onkeyup="getTotal()" type="number"  placeholder="disc" id="disc">
+                <small id="total"></small>
+            </div>
+            <input type="number" placeholder="count" id="count">
+            <input type="text" placeholder="category" id="category">
+            <button id="submit">اضافة</button>
+            <div id="mas"></div>
+        </div>
+
+        <div class="outputs">
+            <br>
+            <div id="delall">
+
+            </div>
+            <br>
+            <div class="searchblok">
+                <input onkeyup="searchDate(this.value)" type="text" id="search" placeholder="Search">
+                <div class="butSearch">
+                    <button onclick="getsearchmood(this.id)" id="searchTitle">search by title</button>
+                    <button onclick="getsearchmood(this.id)" id="searchCategory">search by title</button>
+                </div>
+            </div>
+
+            <table>
+                <tr>
+                    <th>رقم المعرف</th>
+                    <th>العنوان</th>
+                    <th>السعر</th>
+                    <th>الضريبة</th>
+                    <th>الاعلانات</th>
+                    <th>الخصم</th><!--discount-->
+                    <th>total</th>
+                   
+                    <th>الفئة</th><!--category-->
+                    <th>تعديل</th>
+                    <th>حذف</th>
+                </tr>
+                <tbody id="tbody">
+                    
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="prosj.js"></script>
+</body>
+</html>
